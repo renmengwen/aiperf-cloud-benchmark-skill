@@ -1,0 +1,5 @@
+interface:
+  display_name: "AIPerf Cloud Benchmark"
+  short_description: "Install AIPerf and benchmark cloud model APIs"
+  default_prompt: "Use $aiperf-cloud-benchmark to install and initialize its isolated runtime, then prepare an OpenAI-compatible cloud benchmark."
+
